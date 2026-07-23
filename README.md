@@ -1,4 +1,4 @@
-<h1 align="center">Ahmad Qadeer</h1>
+<h1 align="center">Muhammad Ahmad</h1>
 <h3 align="center">Software Engineer — Mobile & Backend | Building products, not just prototypes</h3>
 
 <p align="center">
